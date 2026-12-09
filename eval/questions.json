@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "question": "How much did I spend in total?",
+    "type": "number",
+    "expected": 208250.0
+  },
+  {
+    "id": 2,
+    "question": "How much did I spend on food (groceries)?",
+    "type": "number",
+    "expected": 77720.0
+  },
+  {
+    "id": 3,
+    "question": "How much did I spend in cafes and on food delivery?",
+    "type": "number",
+    "expected": 35550.0
+  },
+  {
+    "id": 4,
+    "question": "How much did I spend on transport?",
+    "type": "number",
+    "expected": 2010.0
+  },
+  {
+    "id": 5,
+    "question": "Which category do I spend the most on?",
+    "type": "category",
+    "expected": "food"
+  },
+  {
+    "id": 6,
+    "question": "What is my average spending per day?",
+    "type": "number",
+    "expected": 10412.5
+  },
+  {
+    "id": 7,
+    "question": "If I keep spending like this, how much will I spend in total this month?",
+    "type": "number",
+    "expected": 312375.0
+  },
+  {
+    "id": 8,
+    "question": "How many days are left in the month?",
+    "type": "number",
+    "expected": 10.0
+  },
+  {
+    "id": 9,
+    "question": "I have 50,000 tenge. If I spend 3,000 tenge per day until the end of the month, how much will I have left?",
+    "type": "number",
+    "expected": 20000.0
+  },
+  {
+    "id": 10,
+    "question": "I have 80,000 tenge. For how many full days is it enough if I spend 4,500 tenge a day?",
+    "type": "number",
+    "expected": 17.0
+  },
+  {
+    "id": 11,
+    "question": "I have 60,000 tenge. How much can I spend per day so that it lasts until the end of the month?",
+    "type": "number",
+    "expected": 6000.0
+  },
+  {
+    "id": 12,
+    "question": "What was my single biggest expense (amount)?",
+    "type": "number",
+    "expected": 12400.0
+  },
+  {
+    "id": 13,
+    "question": "What was my biggest expense in the cafe category (amount)?",
+    "type": "number",
+    "expected": 4970.0
+  },
+  {
+    "id": 14,
+    "question": "How much do I pay for subscriptions and mobile?",
+    "type": "number",
+    "expected": 4480.0
+  },
+  {
+    "id": 15,
+    "question": "How much did I spend on entertainment?",
+    "type": "number",
+    "expected": 20410.0
+  },
+  {
+    "id": 16,
+    "question": "How much did I spend on shopping and cafes together?",
+    "type": "number",
+    "expected": 65850.0
+  },
+  {
+    "id": 17,
+    "question": "I have 100,000 tenge. If I spend my current average per day, how much will I have after 10 days?",
+    "type": "number",
+    "expected": -4125.0
+  },
+  {
+    "id": 18,
+    "question": "How much did I spend on health?",
+    "type": "number",
+    "expected": 2600.0
+  },
+  {
+    "id": 19,
+    "question": "Сколько я потратил на такси и транспорт?",
+    "type": "number",
+    "expected": 2010.0
+  },
+  {
+    "id": 20,
+    "question": "Азық-түлікке қанша ақша жұмсадым?",
+    "type": "number",
+    "expected": 77720.0
+  }
+]
