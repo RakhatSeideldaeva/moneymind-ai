@@ -1,12 +1,7 @@
 # DECISIONS
 
-Important decisions, including where the agent was wrong and how it was noticed.
-Entries marked ✍️ must be written by the group from your own experience.
-
 ## D1. Tool switch: from Copilot/OpenCode to Claude
-✍️ The proposal named GitHub Copilot Free and OpenCode with free OpenRouter models.
-Most of the code was then generated in one session with Claude (date: 9 Dec 2026, see agent-logs/).
-Write here honestly why you switched (e.g. the deadline was missed, free limits) and whether it was paid or free.
+The proposal named GitHub Copilot Free (agent mode) and OpenCode with free OpenRouter models. We did not start the implementation in time: at the checkpoint (16 Nov) and at the code freeze (6 Dec) the repository still had only the initial commit, so we missed both deadlines. On 9 Dec 2026 we had to build the whole MVP in one day. With the free OpenRouter limit (50 requests/day) shared by three people this was not realistic, so we switched to Claude (claude.ai, paid Pro plan). In one session Claude wrote the plan, the code, the tests and the evaluation script; we uploaded the files to GitHub, each member her own part, and checked them (see agent-logs/). The OpenRouter models are still used inside the product (categorization and the chat agent).
 
 ## D2. Numbers come from Python tools, not from the model
 The LLM never does arithmetic. `moneymind/tools.py` has pure functions; the agent (`agent.py`) gives the model
@@ -43,6 +38,8 @@ The first keyword list had `"spa"`, `"bus"`, `"book"`, `"olymp"`. These match in
 (`"bus"` in "business", `"book"` in "facebook"; `"olymp"` would also match a betting company).
 Noticed when reviewing the list; removed or replaced with longer keywords.
 
-### W3. ✍️ Your own cases
-Add at least 1–2 cases from your own sessions: what the agent did wrong, how you noticed (test failed,
-wrong number in the chat, error in the app), what you changed.
+### W3. A link copied with a colon created a wrong folder name
+When the agent gave us the upload link for agent-logs, the link in its message was directly followed by a colon. When we copied it, the colon became part of the URL and GitHub showed the target folder as agent-logs:. We noticed it in the path at the top of the upload page before committing, cancelled, and opened the link again without the colon. After that the agent gave links in separate code blocks so they could be copied exactly.
+
+### W4. Files were uploaded to the wrong folder
+The six files of the moneymind package were first uploaded to the repository root instead of moneymind/, and .env.example lost its leading dot when it was downloaded. The app could not import moneymind. We noticed it when the repository was checked file by file, and moved the files by renaming them on GitHub (agent.py → moneymind/agent.py). This was our mistake in following the instructions, not the agent's.
