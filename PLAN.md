@@ -1,7 +1,7 @@
 # PLAN — MoneyMind AI
 
 Group 10: Rakhat Seideldaeva, Altynai Kurmankul, Aizere Orynbassarova
-Written before the code, on [date of commit].
+
 
 ## Problem and user
 Students often don't know where their money goes and run out before the end of the month.
