@@ -4,9 +4,7 @@
 
 | File | Date | Who | Tool | What the session did |
 |---|---|---|---|---|
-| `01-claude-build-mvp.md` | 2026-12-09 | [Altynai, Aizere] | Claude | Plan, full MVP code, tests, evaluation script |
-| `02-...` | | | | |
-| `03-...` | | | | |
+| `01-claude-build-mvp.md` | 2026-12-09 | Altynai, Aizere | Claude | Plan, full MVP code, tests, evaluation script |
 
 How to export:
 - **Claude (claude.ai):** copy or export the conversation and save it here as Markdown.
