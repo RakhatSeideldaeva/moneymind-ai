@@ -79,7 +79,7 @@ Model: `[fill in]`, run on [date].
 
 | Categorization | Accuracy |
 |---|---|
-| Keyword rules (baseline) | [..]% |
+| Keyword rules (baseline) | 87% |
 | LLM | [..]% |
 
 | Questions | Correct |
