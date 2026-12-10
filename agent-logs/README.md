@@ -4,7 +4,7 @@
 
 | File | Date | Who | Tool | What the session did |
 |---|---|---|---|---|
-| `01-claude-build-mvp.md` | 2026-12-09 | [name] | Claude | Plan, full MVP code, tests, evaluation script |
+| `01-claude-build-mvp.md` | 2026-12-09 | [Altynai, Aizere] | Claude | Plan, full MVP code, tests, evaluation script |
 | `02-...` | | | | |
 | `03-...` | | | | |
 
