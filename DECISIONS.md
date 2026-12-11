@@ -43,3 +43,10 @@ When the agent gave us the upload link for agent-logs, the link in its message w
 
 ### W4. Files were uploaded to the wrong folder
 The six files of the moneymind package were first uploaded to the repository root instead of moneymind/, and .env.example lost its leading dot when it was downloaded. The app could not import moneymind. We noticed it when the repository was checked file by file, and moved the files by renaming them on GitHub (agent.py → moneymind/agent.py). This was our mistake in following the instructions, not the agent's.
+
+
+### W5. The default free model stopped being free
+The agent set `openai/gpt-oss-20b:free` as the default model without being able to check the list of free models.
+When we ran the app on 11 Dec, OpenRouter answered "404 - This model is unavailable for free".
+We noticed it in the chat on the first question and switched to `nvidia/nemotron-3.5-super-vl:free`
+(a free model with tool support) via `MONEYMIND_MODEL` in `.env`.
