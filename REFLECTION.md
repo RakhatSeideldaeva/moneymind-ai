@@ -54,4 +54,18 @@ What we would never trust the agent with without checking:
 
 ## 5. Evaluation results and what they mean
 
-To be added after running the evaluation.
+We ran the evaluation on 11 December 2026 with `nvidia/nemotron-3.5-super-vl:free`
+(full results in `eval/results/report.md`).
+
+- **Categorization:** the LLM labelled 98 of 100 transactions correctly, the keyword rules 87.
+  The keyword score is too optimistic (see section 2), so the real gap is probably larger.
+  The two LLM errors are listed in `eval/results/categorization.json`.
+- **Questions:** the agent with tools answered 20 of 20 correctly, the same model without tools 19 of 20.
+  The only mistake was question 3 (cafe spending): without tools the model added the numbers itself
+  and got 33,620 instead of 35,550. With tools the agent called `category_total` and got the exact answer.
+
+What this means: the tools make the numbers exact, but on our small test month (about 50 transactions)
+the model without tools is also usually right, so the difference is only one question.
+A larger or messier dataset would show the difference better.
+We also hit the free limit (50 requests per day) after 14 questions and finished the run with a second
+member's key the same day.
