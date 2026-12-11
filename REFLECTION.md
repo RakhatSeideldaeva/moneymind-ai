@@ -1,19 +1,21 @@
 # REFLECTION
 
+Group 10: Rakhat Seideldaeva, Altynai Kurmankul, Aizere Orynbassarova.
+
 ## 1. What we delegated to the agent
 
-Claude wrote all the code (`moneymind/` and `app.py`), 30 tests, the evaluation script,
-generated the synthetic sample data, labelled the 100 evaluation transactions.
+Claude wrote all the code (`moneymind/` and `app.py`), 30 tests and the evaluation script,
+generated the synthetic sample data and labelled the 100 evaluation transactions.
 
 What we did ourselves:
 - split the project into three parts and uploaded them to GitHub, each member from her own account;
 - checked the target folder before every commit; this is how we caught the `agent-logs:` folder name
   and the package files that landed in the root instead of `moneymind/`;
-- We checked the 100 labels by hand and changed N of them;
+- checked the 100 labels by hand and did not need to change any;
 - wrote D1 and the W cases in DECISIONS.md and this reflection.
 
-The split follows the proposal: Rakhat - the agent loop and calculation tools,
-Altynai - the Streamlit interface and sample data, Aizere - tests and evaluation.
+The split follows the proposal: Rakhat — the agent loop and calculation tools,
+Altynai — the Streamlit interface and sample data, Aizere — tests and evaluation.
 
 ## 2. Where the agent failed
 
@@ -31,9 +33,8 @@ and by comparing the result with what we wrote in the proposal.
 ## 3. Our process and what went wrong
 
 We missed both the checkpoint (16 Nov) and the code freeze (6 Dec): until 9 Dec the repository had only
-the initial commit. The main reason was
-we had many other deadlines in November and we did not split the work early enough also we hit the free limits
-and stopped.
+the initial commit. The main reasons were that we had many other deadlines in November,
+we did not split the work early enough, and we hit the free limits and stopped.
 
 What we would do differently:
 - write PLAN.md right after the proposal and commit at least every two or three days;
@@ -41,15 +42,16 @@ What we would do differently:
 
 ## 4. What we think of the tools
 
-Claude explained each step,
-found some of its own bugs (dates, keywords) and wrote tests for them. The downsides:
-it is paid ([paid Pro plan]); it still made small mistakes that broke things (the colon after a link);
-and the code is large, so we needed time to read and understand our own parts.
-
-
+Claude explained each step, found some of its own bugs (dates, keywords) and wrote tests for them.
+The downsides: it is paid (paid Pro plan); it still made small mistakes that broke things
+(the colon after a link); and the code is large, so we needed time to read and understand our own parts.
 
 What we would never trust the agent with without checking:
-- numbers and calculations - that is why the expected answers in the evaluation are computed separately from the code;
-- labelling its own test data - the score becomes too optimistic;
-- paths, links and file names - one extra character breaks the upload;
+- numbers and calculations — that is why the expected answers in the evaluation are computed separately from the code;
+- labelling its own test data — the score becomes too optimistic;
+- paths, links and file names — one extra character breaks the upload;
 - anything we will have to explain at the defense: "the agent wrote it" is not an answer.
+
+## 5. Evaluation results and what they mean
+
+To be added after running the evaluation.
