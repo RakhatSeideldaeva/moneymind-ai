@@ -1,0 +1,307 @@
+[
+  {
+    "id": 1,
+    "question": "How much did I spend in total?",
+    "type": "number",
+    "expected": 208250.0,
+    "agent_raw": "You spent a total of ₸208,250.\n\nANSWER: ₸208,250",
+    "agent": 208250.0,
+    "agent_ok": true,
+    "agent_tools": [
+      "total_spent"
+    ],
+    "baseline_raw": "You spent a total of 208,250 tenge.\n\nANSWER: 208250",
+    "baseline": 208250.0,
+    "baseline_ok": true
+  },
+  {
+    "id": 2,
+    "question": "How much did I spend on food (groceries)?",
+    "type": "number",
+    "expected": 77720.0,
+    "agent_raw": "Вы потратили на продукты (food) 77 720 ₸.\n\nANSWER: 77720 ₸",
+    "agent": 77720.0,
+    "agent_ok": true,
+    "agent_tools": [
+      "category_total"
+    ],
+    "baseline_raw": "You spent 77,720 tenge on food (groceries).\n\nANSWER: 77720 tenge",
+    "baseline": 77720.0,
+    "baseline_ok": true
+  },
+  {
+    "id": 3,
+    "question": "How much did I spend in cafes and on food delivery?",
+    "type": "number",
+    "expected": 35550.0,
+    "agent_raw": "You spent **35,550 ₸** in cafes and **77,720 ₸** on food.\n\nANSWER: Cafes 35,550 ₸, Food 77,720 ₸",
+    "agent": 35550.0,
+    "agent_ok": true,
+    "agent_tools": [
+      "category_total",
+      "category_total"
+    ],
+    "baseline_raw": "You spent 33,620 tenge on cafes and food delivery (all transactions categorized as “cafe,” including Coffee Boom, KFC, and Glovo delivery).\n\nANSWER: 33620",
+    "baseline": 33620.0,
+    "baseline_ok": false
+  },
+  {
+    "id": 4,
+    "question": "How much did I spend on transport?",
+    "type": "number",
+    "expected": 2010.0,
+    "agent_raw": "Вы потратили на транспорт 2010 ₸.\n\nANSWER: 2010 ₸",
+    "agent": 2010.0,
+    "agent_ok": true,
+    "agent_tools": [
+      "category_total"
+    ],
+    "baseline_raw": "You spent 2,010 tenge on transport (two Yandex Go rides).\n\nANSWER: 2010",
+    "baseline": 2010.0,
+    "baseline_ok": true
+  },
+  {
+    "id": 5,
+    "question": "Which category do I spend the most on?",
+    "type": "category",
+    "expected": "food",
+    "agent_raw": "You spend the most on **food** — ₸77,720.\n\nANSWER: food",
+    "agent": "food",
+    "agent_ok": true,
+    "agent_tools": [
+      "spending_by_category"
+    ],
+    "baseline_raw": "You spend the most on **food** — 77,720 tenge total.\n\nANSWER: food",
+    "baseline": "food",
+    "baseline_ok": true
+  },
+  {
+    "id": 6,
+    "question": "What is my average spending per day?",
+    "type": "number",
+    "expected": 10412.5,
+    "agent_raw": "Your average spending per day is ₸10,412.50.\n\nANSWER: 10412.5",
+    "agent": 10412.5,
+    "agent_ok": true,
+    "agent_tools": [
+      "daily_average"
+    ],
+    "baseline_raw": "Your total spending from Nov 1–20 is 208,250 tenge over 20 days, which is 10,412.5 tenge per day.\n\nANSWER: 10412.5",
+    "baseline": 10412.5,
+    "baseline_ok": true
+  },
+  {
+    "id": 7,
+    "question": "If I keep spending like this, how much will I spend in total this month?",
+    "type": "number",
+    "expected": 312375.0,
+    "agent_raw": "If you keep spending at the same rate, you’ll spend about ₸312,375 in total this month.\n\nANSWER: 312375",
+    "agent": 312375.0,
+    "agent_ok": true,
+    "agent_tools": [
+      "forecast_month_end"
+    ],
+    "baseline_raw": "You've spent 208,250 tenge over the first 20 days, averaging about 10,413 tenge per day. Projected across 30 days, that's roughly 312,375 tenge for the month.\n\nANSWER: 312375",
+    "baseline": 312375.0,
+    "baseline_ok": true
+  },
+  {
+    "id": 8,
+    "question": "How many days are left in the month?",
+    "type": "number",
+    "expected": 10.0,
+    "agent_raw": "В этом месяце осталось 10 дней.\n\nANSWER: 10",
+    "agent": 10.0,
+    "agent_ok": true,
+    "agent_tools": [
+      "days_left_in_month"
+    ],
+    "baseline_raw": "November has 30 days. The last expense is dated 2026-11-20, so there are 10 days remaining in the month.\n\nANSWER: 10",
+    "baseline": 10.0,
+    "baseline_ok": true
+  },
+  {
+    "id": 9,
+    "question": "I have 50,000 tenge. If I spend 3,000 tenge per day until the end of the month, how much will I have left?",
+    "type": "number",
+    "expected": 20000.0,
+    "agent_raw": "You have 10 days left in the month. Spending 3,000 tenge per day for 10 days totals 30,000 tenge, leaving you with 20,000 tenge.\n\nANSWER: 20000",
+    "agent": 20000.0,
+    "agent_ok": true,
+    "agent_tools": [
+      "days_left_in_month",
+      "balance_after"
+    ],
+    "baseline_raw": "Assuming today is Nov 20, there are 10 days left in November.  \n3,000 × 10 = 30,000 tenge.  \n50,000 − 30,000 = 20,000 tenge left.\n\nANSWER: 20000",
+    "baseline": 20000.0,
+    "baseline_ok": true
+  },
+  {
+    "id": 10,
+    "question": "I have 80,000 tenge. For how many full days is it enough if I spend 4,500 tenge a day?",
+    "type": "number",
+    "expected": 17.0,
+    "agent_raw": "80,000 tenge at 4,500 tenge per day lasts for 17 full days.\n\nANSWER: 17 days",
+    "agent": 17.0,
+    "agent_ok": true,
+    "agent_tools": [
+      "days_money_lasts"
+    ],
+    "baseline_raw": "80,000 ÷ 4,500 = 17.78, so it covers 17 full days (17 × 4,500 = 76,500 tenge; 18 days would require 81,000 tenge).\n\nANSWER: 17",
+    "baseline": 17.0,
+    "baseline_ok": true
+  },
+  {
+    "id": 11,
+    "question": "I have 60,000 tenge. How much can I spend per day so that it lasts until the end of the month?",
+    "type": "number",
+    "expected": 6000.0,
+    "agent_raw": "You can spend **6,000 tenge per day** for the remaining 10 days of the month so that your 60,000 tenge lasts until the end of the month.\n\nANSWER: 6000 tenge per day",
+    "agent": 6000.0,
+    "agent_ok": true,
+    "agent_tools": [
+      "days_left_in_month",
+      "max_daily_spend"
+    ],
+    "baseline_raw": "November has 30 days. Your last expense is on 2026-11-20, leaving 10 days until the end of the month (Nov 21–30).\n\n60,000 ÷ 10 = 6,000 tenge per day.\n\nANSWER: 6000",
+    "baseline": 6000.0,
+    "baseline_ok": true
+  },
+  {
+    "id": 12,
+    "question": "What was my single biggest expense (amount)?",
+    "type": "number",
+    "expected": 12400.0,
+    "agent_raw": "Your single biggest expense was **₸12,400** for “Wildberries” (shopping) on 2026-11-15.\n\nANSWER: 12400 tenge",
+    "agent": 12400.0,
+    "agent_ok": true,
+    "agent_tools": [
+      "top_expenses"
+    ],
+    "baseline_raw": "Your single biggest expense was 12,400 tenge (Wildberries, shopping, 2026-11-15).\n\nANSWER: 12400",
+    "baseline": 12400.0,
+    "baseline_ok": true
+  },
+  {
+    "id": 13,
+    "question": "What was my biggest expense in the cafe category (amount)?",
+    "type": "number",
+    "expected": 4970.0,
+    "agent_raw": "Your biggest cafe expense was ₸4,970 (Glovo доставка on 2026-11-09).\n\nANSWER: 4970",
+    "agent": 4970.0,
+    "agent_ok": true,
+    "agent_tools": [
+      "top_expenses"
+    ],
+    "baseline_raw": "The largest cafe expense was 4,970 tenge (Glovo доставка on 2026-11-09).\n\nANSWER: 4970",
+    "baseline": 4970.0,
+    "baseline_ok": true
+  },
+  {
+    "id": 14,
+    "question": "How much do I pay for subscriptions and mobile?",
+    "type": "number",
+    "expected": 4480.0,
+    "agent_raw": "Подписки: 4 480 ₸.\n\nКатегории «mobile» в ваших расходах нет — возможно, эти траты учтены в «other» или «subscriptions». Если хотите, могу показать все категории.\n\nANSWER: 4480",
+    "agent": 4480.0,
+    "agent_ok": true,
+    "agent_tools": [
+      "category_total"
+    ],
+    "baseline_raw": "You spent 4,480 tenge on subscriptions and mobile (Spotify 1,490 + Beeline 2,990).\n\nANSWER: 4480",
+    "baseline": 4480.0,
+    "baseline_ok": true
+  },
+  {
+    "id": 15,
+    "question": "How much did I spend on entertainment?",
+    "type": "number",
+    "expected": 20410.0,
+    "agent_raw": "You spent ₸20,410 on entertainment.\n\nANSWER: ₸20,410",
+    "agent": 20410.0,
+    "agent_ok": true,
+    "agent_tools": [
+      "category_total"
+    ],
+    "baseline_raw": "You spent 20,410 tenge on entertainment (all Kinopark 8 visits).\n\nANSWER: 20410",
+    "baseline": 20410.0,
+    "baseline_ok": true
+  },
+  {
+    "id": 16,
+    "question": "How much did I spend on shopping and cafes together?",
+    "type": "number",
+    "expected": 65850.0,
+    "agent_raw": "You spent:\n- Shopping: 30,300 ₸\n- Cafes: 35,550 ₸\n\nTogether: 65,850 ₸\n\nANSWER: 65850",
+    "agent": 65850.0,
+    "agent_ok": true,
+    "agent_tools": [
+      "category_total",
+      "category_total"
+    ],
+    "baseline_raw": "Shopping: 30,300 tenge  \nCafes: 35,550 tenge  \nTogether: 65,850 tenge\n\nANSWER: 65850",
+    "baseline": 65850.0,
+    "baseline_ok": true
+  },
+  {
+    "id": 17,
+    "question": "I have 100,000 tenge. If I spend my current average per day, how much will I have after 10 days?",
+    "type": "number",
+    "expected": -4125.0,
+    "agent_raw": "At your current average of ₸10,412.50 per day, after 10 days you would have **₸-4,125** — meaning you’d run out of money before the 10 days are up.\n\nANSWER: -4125",
+    "agent": -4125.0,
+    "agent_ok": true,
+    "agent_tools": [
+      "daily_average",
+      "balance_after"
+    ],
+    "baseline_raw": "Your total spending is 208,250 tenge over 20 days, which is 10,412.5 tenge per day. Over 10 days you would spend 104,125 tenge. Starting from 100,000 tenge, you would be short by 4,125 tenge.\n\nANSWER: -4125 tenge",
+    "baseline": -4125.0,
+    "baseline_ok": true
+  },
+  {
+    "id": 18,
+    "question": "How much did I spend on health?",
+    "type": "number",
+    "expected": 2600.0,
+    "agent_raw": "You spent ₸2,600 on health.\n\nANSWER: ₸2,600",
+    "agent": 2600.0,
+    "agent_ok": true,
+    "agent_tools": [
+      "category_total"
+    ],
+    "baseline_raw": "You spent 2,600 tenge on health (Аптека Europharma on 2026-11-16).\n\nANSWER: 2600",
+    "baseline": 2600.0,
+    "baseline_ok": true
+  },
+  {
+    "id": 19,
+    "question": "Сколько я потратил на такси и транспорт?",
+    "type": "number",
+    "expected": 2010.0,
+    "agent_raw": "Вы потратили на транспорт 2010 ₸.\n\nANSWER: 2010 ₸",
+    "agent": 2010.0,
+    "agent_ok": true,
+    "agent_tools": [
+      "category_total"
+    ],
+    "baseline_raw": "Вы потратили на такси и транспорт 2010 ₸ (Yandex Go: 1150 + 860).\n\nANSWER: 2010",
+    "baseline": 2010.0,
+    "baseline_ok": true
+  },
+  {
+    "id": 20,
+    "question": "Азық-түлікке қанша ақша жұмсадым?",
+    "type": "number",
+    "expected": 77720.0,
+    "agent_raw": "Азық-түлікке 77 720 ₸ жұмсадыңыз.\n\nANSWER: 77720 ₸",
+    "agent": 77720.0,
+    "agent_ok": true,
+    "agent_tools": [
+      "category_total"
+    ],
+    "baseline_raw": "Азық-түлікке сіз 77 720 ₸ жұмсадың.\n\nANSWER: 77720",
+    "baseline": 77720.0,
+    "baseline_ok": true
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "n": 100,
+  "rules_accuracy": 0.87,
+  "llm_accuracy": 0.98,
+  "llm_errors": [
+    {
+      "description": "ТОО Галмарт",
+      "label": "food",
+      "llm": "shopping"
+    },
+    {
+      "description": "ONAY пополнение карты",
+      "label": "transport",
+      "llm": "other"
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+id,description,label,rules,llm
+1,MAGNUM CASH&CARRY ALMATY,food,food,food
+2,Small супермаркет Тимирязева,food,food,food
+3,ТОО Галмарт,food,other,shopping
+4,Анвар продуктовый,food,other,food
+5,Зеленый базар мясо,food,food,food
+6,ARBUZ.KZ заказ,food,food,food
+7,ИП Минимаркет Айгерим,food,food,food
+8,Магазин у дома продукты,food,food,food
+9,Toimart Достык,food,food,food
+10,Ет пен сүт дүкені,food,other,food
+11,Овощи фрукты рынок Алтын Орда,food,food,food
+12,Хлебозавод Тандыр,food,other,food
+13,Coffee Boom Абая,cafe,cafe,cafe
+14,STARBUCKS MEGA,cafe,cafe,cafe
+15,KFC Достык Плаза,cafe,cafe,cafe
+16,McDonald's Райымбек,cafe,cafe,cafe
+17,GLOVO *order 8812,cafe,cafe,cafe
+18,Wolt Kazakhstan,cafe,cafe,cafe
+19,Яндекс Еда заказ,cafe,cafe,cafe
+20,Lanzhou лапша,cafe,cafe,cafe
+21,Шаурма у вокзала,cafe,cafe,cafe
+22,BAHANDI Burger,cafe,cafe,cafe
+23,Столовая Нархоз,cafe,cafe,cafe
+24,Кафе Rumi,cafe,cafe,cafe
+25,Del Papa пицца,cafe,cafe,cafe
+26,Dodo Pizza,cafe,cafe,cafe
+27,Асхана Береке,cafe,other,cafe
+28,Tomyumbar Сатпаева,cafe,cafe,cafe
+29,YANDEX.GO поездка,transport,other,transport
+30,Яндекс Go такси,transport,transport,transport
+31,ONAY пополнение карты,transport,transport,other
+32,inDrive поездка,transport,transport,transport
+33,Helios АЗС 92,transport,transport,transport
+34,Метрополитен Алматы,transport,food,transport
+35,Автобус 32 оплата QR,transport,transport,transport
+36,Air Astana билет,transport,other,transport
+37,Қалааралық автобус Шымкент,transport,transport,transport
+38,Uber trip,transport,transport,transport
+39,WILDBERRIES заказ,shopping,shopping,shopping
+40,Ozon.kz,shopping,shopping,shopping
+41,Kaspi Магазин смартфон,shopping,shopping,shopping
+42,LC WAIKIKI Mega,shopping,shopping,shopping
+43,ZARA Esentai,shopping,shopping,shopping
+44,Technodom наушники,shopping,shopping,shopping
+45,Sulpak зарядка,shopping,shopping,shopping
+46,Mechta.kz мышь,shopping,shopping,shopping
+47,Fix Price хозтовары,shopping,shopping,shopping
+48,Lamoda кроссовки,shopping,shopping,shopping
+49,Киім дүкені Адал,shopping,other,shopping
+50,IKEA Онлайн,shopping,shopping,shopping
+51,Netflix.com,subscriptions,subscriptions,subscriptions
+52,Spotify P2B3C,subscriptions,subscriptions,subscriptions
+53,Yandex Plus подписка,subscriptions,subscriptions,subscriptions
+54,Apple iCloud 50GB,subscriptions,subscriptions,subscriptions
+55,Google One storage,subscriptions,subscriptions,subscriptions
+56,YouTube Premium,subscriptions,subscriptions,subscriptions
+57,OpenAI ChatGPT Plus,subscriptions,subscriptions,subscriptions
+58,Beeline тариф,subscriptions,subscriptions,subscriptions
+59,Kcell оплата связи,subscriptions,subscriptions,subscriptions
+60,Tele2 Казахстан,subscriptions,subscriptions,subscriptions
+61,Ivi.ru подписка,subscriptions,subscriptions,subscriptions
+62,Coursera course fee,education,education,education
+63,Udemy Python bootcamp,education,education,education
+64,Меломан книги,education,education,education
+65,Marwin учебник,education,education,education
+66,Ксерокс печать реферата,education,education,education
+67,Duolingo Super,education,education,education
+68,Stepik курс,education,education,education
+69,Оплата за обучение Narxoz,education,education,education
+70,Кітап дүкені Фолиант,education,other,education
+71,IELTS регистрация,education,other,education
+72,Аптека Europharma,health,health,health
+73,Биосфера аптека,health,health,health
+74,INVITRO анализы,health,health,health
+75,Стоматология Dental Lux,health,health,health
+76,Клиника Сункар прием врача,health,health,health
+77,Fitness Blitz абонемент,health,health,health
+78,Invictus Gym,health,health,health
+79,Дәріхана Саулық,health,other,health
+80,Kinopark 11 Esentai,entertainment,entertainment,entertainment
+81,Chaplin Cinemas,entertainment,entertainment,entertainment
+82,STEAM PURCHASE,entertainment,entertainment,entertainment
+83,PlayStation Store,entertainment,entertainment,entertainment
+84,Ticketon концерт,entertainment,entertainment,entertainment
+85,Kassir.kz билет,entertainment,entertainment,entertainment
+86,Боулинг Kazbowling,entertainment,entertainment,entertainment
+87,Караоке Звезда,entertainment,entertainment,entertainment
+88,Квест комната Клаустрофобия,entertainment,entertainment,entertainment
+89,Medeu каток вход,entertainment,other,entertainment
+90,Перевод Асхату К.,other,other,other
+91,Перевод по номеру телефона,other,other,other
+92,Снятие наличных ATM Halyk,other,other,other
+93,Kaspi Gold перевод маме,other,other,other
+94,Оплата коммунальных услуг,other,other,other
+95,Комиссия банка,other,other,other
+96,Подарок на день рождения,other,other,other
+97,Благотворительность фонд,other,other,other
+98,Парикмахерская Барбершоп,other,other,other
+99,Химчистка,other,other,other
+100,Штраф за парковку,other,other,other
