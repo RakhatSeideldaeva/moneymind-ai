@@ -36,8 +36,9 @@ streamlit run app.py
 The app opens at http://localhost:8501. Tick **Use sample data** or upload a file from `data/`.
 Without a key the dashboard works (keyword categories), the chat is disabled.
 
-**Model.** Default: `openai/gpt-oss-20b:free`. Free models change often; pick any model that supports tool
-calling at <https://openrouter.ai/models?max_price=0&supported_parameters=tools> and set `MONEYMIND_MODEL` in `.env`.
+**Model.** We used `nvidia/nemotron-3.5-super-vl:free`: put `MONEYMIND_MODEL=nvidia/nemotron-3.5-super-vl:free` in `.env`.
+Free models change often; if it stops working, pick any model that supports tool calling at
+<https://openrouter.ai/models?max_price=0&supported_parameters=tools> and change `MONEYMIND_MODEL`.
 
 ### Input format
 
@@ -75,17 +76,19 @@ Results are written to `eval/results/report.md`. Progress is saved after every q
 
 ### Results
 
-Model: `[fill in]`, run on [date].
+Model: `nvidia/nemotron-3.5-super-vl:free`, run on 11 December 2026.
 
 | Categorization | Accuracy |
 |---|---|
 | Keyword rules (baseline) | 87% |
-| LLM | [..]% |
+| LLM | 98% |
 
 | Questions | Correct |
 |---|---|
-| Agent with tools | [..]/20 |
-| Same model, no tools | [..]/20 |
+| Agent with tools | 20/20 |
+| Same model, no tools | 19/20 |
+
+Full results: `eval/results/report.md`.
 
 Note: the keyword list and the labelled set were written by the same team, so the keyword baseline is optimistic.
 
